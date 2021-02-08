@@ -1,0 +1,18 @@
+the use cases for the different types of actors within our application
+
+![use case diagrams](https://user-images.githubusercontent.com/18134219/107259575-044ba300-69f2-11eb-907e-c1b9a539e45d.jpg)
+
+
+# Actors and use cases
+## Event Creator
+The person that actually creates a new event. After creating an event, they are treated as an interviewer within that event.
+
+## Interviewer
+The people who are in charge of the event. The following user stories apply to them.
+* account creation/login
+* ability to share event
+* view scheduled interviews (as well as swap and schedule shifts)
+
+## Interviewee
+The people signing up for an event. They should be able to do the following
+* sign up for events (cannot overlap with existing interviewers; this will notify interviewers)
