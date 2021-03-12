@@ -1,3 +1,5 @@
+_last updated: 2021-02-07_
+
 the user stories and their acceptance criteria of the initial product
 
 ### Create new event
